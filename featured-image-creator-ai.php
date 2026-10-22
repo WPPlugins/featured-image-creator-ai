@@ -3,12 +3,12 @@
  * Plugin Name: Featured Image Creator AI
  * Plugin URI: https://github.com/gunjanjaswal/Featured-Image-Creator-AI
  * Description: Automatically generate 1200x675px featured images for posts using AI image generation APIs. Bring your own API key.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Requires at least: 5.8
  * Tested up to: 7.1
  * Requires PHP: 7.4
  * Author: Gunjan Jaswal
- * Author URI: https://www.gunjanjaswal.me
+ * Author URI: https://gunjanjaswal.me
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: featured-image-creator-ai
@@ -24,7 +24,7 @@ if (!defined('WPINC')) {
 /**
  * Current plugin version.
  */
-define('AIFIG_VERSION', '1.2.0');
+define('AIFIG_VERSION', '1.2.1');
 define('AIFIG_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('AIFIG_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('AIFIG_PLUGIN_BASENAME', plugin_basename(__FILE__));
